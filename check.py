@@ -6,7 +6,7 @@ import json
 import math
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+AUDIT = Path(__file__).resolve().parent / "audit"
 
 
 def arguments(task, raw):
@@ -63,11 +63,11 @@ def evaluate(row, test):
 
 
 def main():
-    with gzip.open(ROOT / 'tests.json.gz', 'rt') as f:
+    with gzip.open(AUDIT / 'tests.json.gz', 'rt') as f:
         tests = json.load(f)
-    rows = [json.loads(line) for line in (ROOT / 'solutions.jsonl').read_text().splitlines()]
+    rows = [json.loads(line) for line in (AUDIT / 'slice.jsonl').read_text().splitlines()]
     results = [evaluate(row, tests[str(row['task_id'])]) for row in rows]
-    with (ROOT / 'results.csv').open('w', newline='') as f:
+    with (AUDIT / 'results.csv').open('w', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['id','task_id','original','extra_only','combined','first_extra_failure_index'])
         writer.writerows(results)
