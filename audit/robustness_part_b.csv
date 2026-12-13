@@ -1,0 +1,228 @@
+task_id,mutation_type,mutation_line,mutation_original,mutation_changed,original_mbpp,original_plus,mutant_mbpp,mutant_plus,false_pass,original_error,extended_error
+MBPP-9,comparison,6,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-9,range,4,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-11,comparison,3,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-11,range,2,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-18,comparison,20,NotEq,Eq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-19,comparison,3,NotEq,Eq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-20,comparison,2,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-56,comparison,3,Gt,GtE,PASS,PASS,TIMEOUT,TIMEOUT,False,Execution timed out,Solution execution timed out
+MBPP-57,range,5,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-58,comparison,2,Lt,LtE,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-61,range,7,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-65,comparison,4,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+  File ""<string>"", line 5, in recursive_list_sum
+  File ""<string>"", line 3, in recursive_list_sum
+TypeError: 'int' object is not iterable
+","Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 54, in _single_plus_test_worker
+    actual = actual_function(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File ""<string>"", line 5, in recursive_list_sum
+  File ""<string>"", line 3, in recursive_list_sum
+TypeError: 'int' object is not iterable
+"
+MBPP-67,range,2,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+  File ""<string>"", line 7, in bell_number
+IndexError: list assignment index out of range
+","Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 54, in _single_plus_test_worker
+    actual = actual_function(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File ""<string>"", line 3, in bell_number
+IndexError: list assignment index out of range
+"
+MBPP-68,comparison,2,LtE,Lt,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-68,range,2,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-69,comparison,3,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-69,range,10,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-70,comparison,5,NotEq,Eq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-71,comparison,6,Gt,GtE,PASS,PASS,PASS,PASS,False,,
+MBPP-72,comparison,2,NotEq,Eq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-75,comparison,2,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-77,comparison,2,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-79,comparison,4,NotEq,Eq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-90,comparison,4,Gt,GtE,PASS,PASS,PASS,PASS,False,,
+MBPP-100,comparison,5,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-100,range,4,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-101,comparison,5,Gt,GtE,PASS,PASS,PASS,PASS,False,,
+MBPP-101,range,3,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-103,comparison,2,GtE,Gt,PASS,PASS,PASS,PASS,False,,
+MBPP-109,comparison,4,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-109,range,3,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-113,comparison,3,Lt,LtE,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-113,range,6,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,FAIL,True,,Result mismatch
+MBPP-119,range,4,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-125,comparison,6,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-125,range,5,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-128,comparison,5,Gt,GtE,PASS,PASS,PASS,FAIL,True,,Result mismatch
+MBPP-133,comparison,2,Lt,LtE,PASS,PASS,PASS,PASS,False,,
+MBPP-141,comparison,3,Gt,GtE,PASS,PASS,PASS,PASS,False,,
+MBPP-142,comparison,2,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-145,range,5,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-160,comparison,3,LtE,Lt,PASS,PASS,PASS,FAIL,True,,Result mismatch
+MBPP-166,comparison,5,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-166,range,3,"range(..., stop)","range(..., stop - 1)",PASS,PASS,PASS,PASS,False,,
+MBPP-167,comparison,6,NotEq,Eq,PASS,PASS,TIMEOUT,FAIL,False,Execution timed out,Result mismatch
+MBPP-168,comparison,4,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-170,range,3,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+  File ""<string>"", line 3, in sum_range_list
+ValueError: range() arg 3 must not be zero
+","Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 54, in _single_plus_test_worker
+    actual = actual_function(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File ""<string>"", line 3, in sum_range_list
+ValueError: range() arg 3 must not be zero
+"
+MBPP-172,comparison,4,Eq,NotEq,PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
+MBPP-172,range,3,"range(..., stop)","range(..., stop - 1)",PASS,PASS,FAIL,FAIL,False,"Traceback (most recent call last):
+  File ""C:\Users\Schamanichands\Desktop\rl-project-main(1)\rl-project-main\evaluator\runner.py"", line 136, in _tests_worker
+    exec(statement, namespace)
+  File ""<string>"", line 1, in <module>
+AssertionError
+",Result mismatch
