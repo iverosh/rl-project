@@ -48,7 +48,7 @@
 Основная метрика — **False Pass Rate (FPR)**:
 
 $$
-FPR = \frac{\operatorname{Count}(\text{Original PASS и MBPP+ не PASS})}{\operatorname{Count}(\text{Original PASS})}
+FPR = \frac{\mathrm{Count}(\text{Original PASS и MBPP+ не PASS})}{\mathrm{Count}(\text{Original PASS})}
 $$
 
 В основном результате MBPP+ `FAIL` и `TIMEOUT` включены в числитель FPR, поскольку в обоих случаях расширенная проверка не подтвердила решение. При интерпретации они обязательно разделяются: таймаут сам по себе не доказывает семантическую неправильность программы.
